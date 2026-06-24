@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معلومات مسببات الحساسية | KWEIDER SWEETS</title>
+    <style>
+        body {
+            background-color: #fcf9f2; /* نفس لون خلفية تصميمك المريح */
+            margin: 0;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh; /* لتوسيط الصورة في الشاشات الكبيرة */
+            font-family: Arial, sans-serif;
+        }
+        
+        /* تنسيق صورة الجدول */
+        .matrix-image {
+            width: 100%;
+            max-width: 1200px; /* تكبير المساحة لتناسب وضوح صورتك */
+            border-radius: 8px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15); /* ظل خفيف لإبراز الصورة */
+        }
+
+        /* الإخفاء الافتراضي لرسالة التدوير */
+        .rotate-device {
+            display: none; 
+        }
+
+        /* إظهار رسالة التدوير فقط على الهواتف بشكل طولي */
+        @media screen and (orientation: portrait) {
+            .rotate-device {
+                display: block;
+                background-color: #3e2723;
+                color: #d4af37;
+                padding: 12px;
+                text-align: center;
+                border-radius: 6px;
+                margin-bottom: 20px;
+                font-weight: bold;
+                width: 90%;
+                max-width: 400px;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- تنبيه تدوير الشاشة (يظهر للهواتف فقط) -->
+    <div class="rotate-device">🔄 للحصول على رؤية أوضح للجدول، يرجى تدوير الهاتف بالعرض</div>
+
+    <!-- صورة جدول الحساسية (استبدل table.png باسم صورتك) -->
+    <img src="حساسية.png" alt="دليل المكونات والمواد المسببة للحساسية - Kweider Sweets" class="matrix-image">
+
+</body>
+</html>
